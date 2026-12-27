@@ -16,7 +16,7 @@ struct barang arr[MAX];
 int n=0;
 char *namaKelompok[]={"Semen","Cat","Keramik","Sanitasi","Elektronik"};
 
-void bacaFile(){
+void baca(){
     FILE *file=fopen("inventory.txt","r");
     char baris[500];
     n=0;
@@ -249,7 +249,7 @@ void hapusData(){
     tungguEnter();
 }
 
-void menuUtama(){
+void menu(){
     int pilih=0;
     int tombol;
 
@@ -329,8 +329,8 @@ void menuUtama(){
 }
 
 int main(){
-    bacaFile();
-    menuUtama();
+    baca();
+    menu();
 
     system("cls");
 
