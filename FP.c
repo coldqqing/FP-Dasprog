@@ -62,7 +62,7 @@ void tungguEnter(){
     getchar();
 }
 
-void tampilkanData(){
+void datashow(){
     system("cls");
 
     printf("========================================\n");
@@ -94,7 +94,7 @@ void tampilkanData(){
     tungguEnter();
 }
 
-void tambahData(){
+void dataadd(){
     system("cls");
 
     if(n>=MAX){
@@ -145,7 +145,7 @@ void tambahData(){
 }
 
 
-void ubahData(){
+void datachange(){
     system("cls");
 
     char cari[100];
@@ -212,7 +212,7 @@ void ubahData(){
 }
 
 
-void hapusData(){
+void deletedata(){
     system("cls");
 
     char cari[100];
@@ -293,16 +293,16 @@ void menu(){
         }else if(tombol==KEY_ENTER){
             switch(pilih){
                 case 0:
-                    tambahData();
+                    dataadd();
                     break;
                 case 1:
-                    ubahData();
+                    datachange();
                     break;
                 case 2:
-                    hapusData();
+                    deletedata();
                     break;
                 case 3:
-                    tampilkanData();
+                    datashow();
                     break;
                 case 4:
                     return;
@@ -310,16 +310,16 @@ void menu(){
         }else{
             switch(tombol){
                 case 'T':
-                    tambahData();
+                    dataadd();
                     break;
                 case 'U':
-                    ubahData();
+                    datachange();
                     break;
                 case 'H':
-                    hapusData();
+                    deletedata();
                     break;
                 case 'L':
-                    tampilkanData();
+                    datashow();
                     break;
                 case 'K':
                     return;
