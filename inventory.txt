@@ -1,0 +1,20 @@
+1|Semen Gresik|Semen Portland 40 kg|65000
+1|Semen Tiga Roda|Semen Portland 50 kg|75000
+1|Semen Padang|Semen Portland 40 kg|62000
+1|Semen Merah Putih|Semen Portland 40 kg|60000
+2|Dulux|Cat tembok interior 5 kg|180000
+2|Nippon Paint|Cat tembok eksterior 5 kg|160000
+2|Avian|Cat kayu dan besi 1 kg|85000
+2|Jotun|Cat tembok interior 5 kg|210000
+3|Roman|Keramik lantai 40x40 cm|95000
+3|Platinum|Keramik lantai 50x50 cm|110000
+3|Mulia|Keramik dinding 25x40 cm|75000
+3|Milan|Keramik lantai 60x60 cm|145000
+4|Toto|Kloset duduk keramik putih|850000
+4|American Standard|Wastafel kamar mandi|450000
+4|Wasser|Shower kamar mandi|275000
+4|Onda|Keran air stainless|95000
+5|Philips|Lampu LED 12 watt|35000
+5|Panasonic|Saklar lampu tunggal|25000
+5|Schneider|Stop kontak 2 lubang|45000
+5|Broco|Steker listrik 3 kaki|15000
